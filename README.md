@@ -15,7 +15,6 @@ Some of the work:
 - Migrated the entire PLC and SCADA system of a large sugar and ethanol plant from Yokogawa to Rockwell, and moved remote I/O from DeviceNet to EtherNet/IP.
 - Deployed high-availability SCADA with VMware vSphere HA at 3+ clients, cutting SCADA outages from hours to none.
 - Connected OT data to IT: SCADA data into the ERP database, automatic power-generation reports in the cloud, OPC connectivity.
-- Built redundant fiber-optic RSTP rings for the camera systems of 3 solar power plants.
 
 ## Software
 
